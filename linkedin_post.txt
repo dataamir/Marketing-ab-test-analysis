@@ -1,0 +1,30 @@
+Did our new ad actually work, or did we just get lucky? 🎯
+
+I analysed a marketing A/B test (588K users) to find out, using proper statistical inference instead of "Group A sold more."
+
+📊 The setup
+• Test group: saw the new ad
+• Control group: saw a PSA
+• Metric: conversion rate
+
+🔎 What I found
+• Ad: 2.55% conversion vs PSA: 1.79%
+• Absolute lift: +0.77 percentage points
+• Relative lift: ~43% (95% CI: ~30% to 58%)
+• Two-proportion Z-test p-value ≈ 1.7e-13, confirmed with a Chi-Square test
+• Translation: the uplift is not luck, at well above 95% confidence
+
+💰 Business impact
+Rolling the new ad out to everyone would bring roughly 4,500 additional customers (95% CI: ~3,500 to 5,500).
+
+⚠️ What I learned
+Statistical significance ≠ business value. The control group was only ~4% of users, so the size of the lift is less certain than its significance. And beating a PSA doesn't prove ROI against ad spend, so that's the next thing to check.
+
+Tools: Python, Pandas, SciPy, Statsmodels, Jupyter
+
+Full notebook + code on GitHub 👇
+🔗 [your GitHub link]
+
+Would love feedback from anyone working in growth or experimentation. What would you check next?
+
+#DataAnalytics #ABTesting #Python #Statistics #DataScience #MarketingAnalytics #HypothesisTesting

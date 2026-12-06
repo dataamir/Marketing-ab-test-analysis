@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store
+# Kaggle data is not redistributed; download it yourself (see README)
+data/
+marketing_AB.csv
